@@ -1,0 +1,9 @@
+# /Abdul Bari Dental Surgery (Zubaida Medical Centre)/
+
+Canonical Origin: https://haseeb-demo.github.io/abdul-bari-dental-surgery-zubaida-medical-centre
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/abdul-bari-dental-surgery-zubaida-medical-centre/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/abdul-bari-dental-surgery-zubaida-medical-centre/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/abdul-bari-dental-surgery-zubaida-medical-centre/robots.txt): Crawler rules and permissions.
